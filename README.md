@@ -1,7 +1,5 @@
 # PAF · Portable Archive Format
 
-**Read it as a PDF. Extract it as a ZIP. Each file is compressed once.**
-
 PAF gives a directory a human-readable front page. Open a project in a PDF viewer to see what's inside. Open the same file in an archive manager to restore the directory tree. Both views point to the same compressed data.
 
 No dedicated PAF viewer is required.

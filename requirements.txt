@@ -1,0 +1,4 @@
+# Optional tools and reproducible example build. Use Python 3.12.
+pypdf==6.21.4
+fonttools==4.61.1
+reportlab==4.4.10
